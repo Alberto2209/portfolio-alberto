@@ -24,8 +24,8 @@ HTML, CSS y JavaScript, sin librerías externas.
 ## Cómo verlo en local
 
 ```bash
-git clone https://github.com/Alberto2209/portfolio.git
-cd portfolio
+git clone https://github.com/Alberto2209/portfolio-alberto.git
+cd portfolio-alberto
 ```
 
 Abre `index.html` en el navegador.
