@@ -1,2 +1,37 @@
-# portfolio-alberto
-Portfolio personal de Alberto Barceló, estudiante de DAM interesado en frontend, backend y análisis de datos.
+# Portfolio — Alberto Barceló Carceller
+
+Mi portfolio personal, donde presento mi perfil, mis tecnologías, mis proyectos y mi formación.
+
+**Web:** https://TU-URL.vercel.app
+
+## Sobre mí
+
+Tengo 19 años y estudio el Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM) en La Salle Santo Ángel, Zaragoza. Me muevo entre frontend, backend y análisis de datos, y estoy aprendiendo este último por mi cuenta.
+
+## Sobre este proyecto
+
+Es una web estática de una sola página con:
+
+- Diseño responsive, adaptado a móvil y escritorio.
+- Modo claro y oscuro.
+- Animaciones al hacer scroll, texto animado y fondo en movimiento.
+- Botón para copiar mi correo.
+
+## Tecnologías
+
+HTML, CSS y JavaScript, sin librerías externas.
+
+## Cómo verlo en local
+
+```bash
+git clone https://github.com/Alberto2209/portfolio.git
+cd portfolio
+```
+
+Abre `index.html` en el navegador.
+
+## Contacto
+
+- Correo: albertobarcelo22@gmail.com
+- LinkedIn: https://es.linkedin.com/in/alberto-barcel%C3%B3-carceller-998105388
+- GitHub: https://github.com/Alberto2209
